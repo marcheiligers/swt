@@ -1,3 +1,11 @@
+# 4.39
+
+## Improvements
+
+* Update to 4.39
+* Added aarch64 support
+* Added `swt:check` and `swt:update` Rake tasks 
+
 # 4.18
 
 ## Improvements

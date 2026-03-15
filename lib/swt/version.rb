@@ -1,3 +1,3 @@
 module Swt
-  VERSION = "4.18.0"
+  VERSION = "4.39.0"
 end
