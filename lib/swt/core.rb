@@ -28,6 +28,8 @@ module Swt
     import org.eclipse.swt.widgets.ToolBar
     import org.eclipse.swt.widgets.ToolItem
     import org.eclipse.swt.widgets.ToolTip
+    import org.eclipse.swt.widgets.Tree
+    import org.eclipse.swt.widgets.TreeItem
   end
 
   module Custom
